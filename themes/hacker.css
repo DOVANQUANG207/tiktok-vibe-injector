@@ -1,0 +1,61 @@
+/* TIKTOK HACKER MATRIX MOD */
+
+/* 1. Nền đen kịt và chữ xanh lá cây */
+body, [class*="MainContainer"], [class*="LayoutContainer"], [class*="AppContainer"], [class*="MainBody"] {
+    background-color: #000 !important;
+    color: #0f0 !important;
+}
+
+/* 2. Font chữ Terminal */
+* {
+    font-family: 'Consolas', 'Courier New', monospace !important;
+    cursor: text !important; /* Đổi trỏ chuột thành hình con trỏ soạn thảo */
+}
+
+/* 3. Phủ xanh toàn bộ Text với hiệu ứng Glow nhẹ */
+h1, h2, h3, p, span, a, div {
+    color: #0f0 !important;
+    text-shadow: 0 0 3px #0f0 !important;
+}
+
+/* 4. Xóa màu nền trắng/xám của các khối hộp */
+[class*="DivVideoContainer"], [class*="DivContentContainer"], [class*="DivItemContainer"] {
+    background: #000 !important;
+    border: 1px solid #0f0 !important;
+    border-radius: 0 !important; /* Vuông vức */
+}
+
+/* 5. Ám xanh toàn bộ Video và Hình ảnh */
+video, img {
+    /* Bộ lọc thần thánh biến mọi thứ thành màn hình máy tính cũ */
+    filter: grayscale(100%) sepia(100%) hue-rotate(80deg) saturate(300%) contrast(1.5) !important;
+    border: 1px solid #0f0 !important;
+    border-radius: 0 !important;
+}
+
+/* 6. Viền đứt đoạn cho Header và Sidebar */
+header, [class*="HeaderContainer"], nav, [class*="SidebarContainer"] {
+    background-color: #000 !important;
+    border: none !important;
+    border-bottom: 1px dashed #0f0 !important;
+    border-right: 1px dashed #0f0 !important;
+}
+
+/* 7. Xóa bo tròn và đổi nền nút bấm */
+button {
+    background-color: #000 !important;
+    color: #0f0 !important;
+    border: 1px solid #0f0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+button:hover {
+    background-color: #0f0 !important;
+    color: #000 !important;
+}
+
+/* 8. Các icon SVG (Nút tym, share) phủ màu xanh */
+svg {
+    fill: #0f0 !important;
+}

@@ -1,0 +1,77 @@
+/* TIKTOK CYBERPUNK MOD */
+
+/* 1. Nền tối và Ánh sáng Neon */
+body, [class*="MainContainer"], [class*="LayoutContainer"], [class*="AppContainer"], [class*="MainBody"] {
+    background-color: #0b0c10 !important;
+    color: #66fcf1 !important;
+}
+
+/* 2. Đổi font chữ kiểu Hacker / Tương lai */
+h1, h2, h3, h4, p, span, a, div {
+    font-family: 'Courier New', Courier, monospace !important;
+}
+
+/* 3. Đổi màu toàn bộ text sang Xám/Xanh nhạt */
+h1, h2, h3, p, span, div {
+    color: #c5c6c7 !important;
+}
+
+/* 4. Các thẻ Hashtag và Link phát sáng Đỏ Neon */
+a[href*="/tag/"], strong, a {
+    color: #ff003c !important;
+    text-shadow: 0 0 5px #ff003c, 0 0 10px #ff003c !important;
+    text-decoration: none !important;
+}
+
+/* 5. Hiệu ứng cho Video Player */
+video {
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.4), 0 0 50px rgba(255, 0, 255, 0.4) !important;
+    border-radius: 12px !important;
+    border: 2px solid #66fcf1 !important;
+    filter: contrast(1.1) saturate(1.2) !important; /* Làm video rực rỡ hơn */
+}
+
+/* 6. Các Nút bấm (Tym, Comment, Share) */
+button {
+    background-color: transparent !important;
+    border: 1px solid #45a29e !important;
+    color: #66fcf1 !important;
+    box-shadow: inset 0 0 10px #45a29e !important;
+    transition: all 0.2s ease-in-out !important;
+    border-radius: 8px !important;
+}
+
+button:hover {
+    background-color: #66fcf1 !important;
+    color: #000 !important;
+    box-shadow: 0 0 20px #66fcf1 !important;
+    transform: scale(1.05) !important;
+}
+
+/* 7. Header (Thanh điều hướng trên cùng) làm mờ kiểu Kính trong suốt */
+header, [class*="HeaderContainer"] {
+    background: rgba(11, 12, 16, 0.8) !important;
+    border-bottom: 2px solid #ff003c !important;
+    backdrop-filter: blur(15px) !important;
+    -webkit-backdrop-filter: blur(15px) !important;
+}
+
+/* 8. Sidebar (Thanh menu bên trái) */
+[class*="SidebarContainer"], nav {
+    background: rgba(11, 12, 16, 0.8) !important;
+    backdrop-filter: blur(10px) !important;
+    border-right: 2px dashed #45a29e !important;
+}
+
+/* 9. Đổi con trỏ chuột (Crosshair) */
+* {
+    cursor: crosshair !important;
+}
+
+/* 10. Chỉnh thanh tìm kiếm */
+input[type="text"], input[type="search"] {
+    background: #1f2833 !important;
+    color: #66fcf1 !important;
+    border: 1px solid #66fcf1 !important;
+    border-radius: 4px !important;
+}
