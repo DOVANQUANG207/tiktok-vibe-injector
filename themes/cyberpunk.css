@@ -1,77 +1,112 @@
-/* TIKTOK CYBERPUNK MOD */
+/* TIKTOK CYBERPUNK MOD - V2 (EXTREME NEON) */
 
-/* 1. Nền tối và Ánh sáng Neon */
+/* 1. Nền động Cyberpunk (Animated Gradient) */
 body, [class*="MainContainer"], [class*="LayoutContainer"], [class*="AppContainer"], [class*="MainBody"] {
-    background-color: #0b0c10 !important;
-    color: #66fcf1 !important;
+    background: linear-gradient(45deg, #0f0c29, #302b63, #24243e) !important;
+    background-size: 400% 400% !important;
+    animation: CyberpunkBG 15s ease infinite !important;
+    color: #fff !important;
 }
 
-/* 2. Đổi font chữ kiểu Hacker / Tương lai */
-h1, h2, h3, h4, p, span, a, div {
-    font-family: 'Courier New', Courier, monospace !important;
+@keyframes CyberpunkBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
-/* 3. Đổi màu toàn bộ text sang Xám/Xanh nhạt */
-h1, h2, h3, p, span, div {
-    color: #c5c6c7 !important;
+/* Thêm lưới Grid mờ phía sau */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background-image: 
+        linear-gradient(rgba(0, 242, 254, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 242, 254, 0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+    z-index: -1;
+    pointer-events: none;
 }
 
-/* 4. Các thẻ Hashtag và Link phát sáng Đỏ Neon */
-a[href*="/tag/"], strong, a {
-    color: #ff003c !important;
-    text-shadow: 0 0 5px #ff003c, 0 0 10px #ff003c !important;
-    text-decoration: none !important;
-}
-
-/* 5. Hiệu ứng cho Video Player */
-video {
-    box-shadow: 0 0 30px rgba(0, 255, 255, 0.4), 0 0 50px rgba(255, 0, 255, 0.4) !important;
-    border-radius: 12px !important;
-    border: 2px solid #66fcf1 !important;
-    filter: contrast(1.1) saturate(1.2) !important; /* Làm video rực rỡ hơn */
-}
-
-/* 6. Các Nút bấm (Tym, Comment, Share) */
-button {
-    background-color: transparent !important;
-    border: 1px solid #45a29e !important;
-    color: #66fcf1 !important;
-    box-shadow: inset 0 0 10px #45a29e !important;
-    transition: all 0.2s ease-in-out !important;
-    border-radius: 8px !important;
-}
-
-button:hover {
-    background-color: #66fcf1 !important;
-    color: #000 !important;
-    box-shadow: 0 0 20px #66fcf1 !important;
-    transform: scale(1.05) !important;
-}
-
-/* 7. Header (Thanh điều hướng trên cùng) làm mờ kiểu Kính trong suốt */
-header, [class*="HeaderContainer"] {
-    background: rgba(11, 12, 16, 0.8) !important;
-    border-bottom: 2px solid #ff003c !important;
-    backdrop-filter: blur(15px) !important;
-    -webkit-backdrop-filter: blur(15px) !important;
-}
-
-/* 8. Sidebar (Thanh menu bên trái) */
-[class*="SidebarContainer"], nav {
-    background: rgba(11, 12, 16, 0.8) !important;
-    backdrop-filter: blur(10px) !important;
-    border-right: 2px dashed #45a29e !important;
-}
-
-/* 9. Đổi con trỏ chuột (Crosshair) */
+/* 2. Đổi font chữ hiện đại */
 * {
-    cursor: crosshair !important;
+    font-family: 'Inter', 'Segoe UI', sans-serif !important;
 }
 
-/* 10. Chỉnh thanh tìm kiếm */
+/* 3. Chữ phát sáng (Neon Text) */
+h1, h2, h3, p, span, div {
+    color: #e0e0e0 !important;
+}
+
+/* Username & Hashtag phát sáng màu Hồng Neon */
+a[href*="/tag/"], a[href*="/@"], strong {
+    color: #ff007f !important;
+    text-shadow: 0 0 8px rgba(255, 0, 127, 0.8), 0 0 15px rgba(255, 0, 127, 0.5) !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+}
+
+/* 4. Viền Video phát sáng (Breathing Glow) */
+video {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 40px rgba(255, 0, 255, 0.3) !important;
+    border-radius: 16px !important;
+    border: 2px solid rgba(0, 242, 254, 0.8) !important;
+    animation: VideoPulse 3s infinite alternate !important;
+}
+
+@keyframes VideoPulse {
+    0% { box-shadow: 0 0 20px rgba(0, 242, 254, 0.4), 0 0 40px rgba(255, 0, 127, 0.2); }
+    100% { box-shadow: 0 0 40px rgba(0, 242, 254, 0.8), 0 0 60px rgba(255, 0, 127, 0.6); }
+}
+
+/* 5. Giao diện Kính trong suốt (Glassmorphism) cho Sidebar & Header */
+header, [class*="HeaderContainer"], nav, [class*="SidebarContainer"] {
+    background: rgba(15, 12, 41, 0.6) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(0, 242, 254, 0.2) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Bo tròn Sidebar cho bớt cứng nhắc */
+[class*="SidebarContainer"] {
+    border-right: 2px solid rgba(255, 0, 127, 0.5) !important;
+    border-radius: 0 20px 20px 0 !important;
+}
+
+/* 6. Nút bấm tương tác bên phải (Tym, Comment, Share) */
+button, [class*="ActionItemContainer"] {
+    background: rgba(0, 242, 254, 0.05) !important;
+    border: 1px solid rgba(0, 242, 254, 0.3) !important;
+    border-radius: 16px !important;
+    backdrop-filter: blur(5px) !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+button:hover, [class*="ActionItemContainer"]:hover {
+    background: rgba(255, 0, 127, 0.2) !important;
+    border-color: #ff007f !important;
+    transform: scale(1.15) translateY(-2px) !important;
+    box-shadow: 0 10px 20px rgba(255, 0, 127, 0.4) !important;
+}
+
+/* 7. Thanh Tìm Kiếm */
 input[type="text"], input[type="search"] {
-    background: #1f2833 !important;
-    color: #66fcf1 !important;
-    border: 1px solid #66fcf1 !important;
-    border-radius: 4px !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #00f2fe !important;
+    border: 2px solid rgba(0, 242, 254, 0.3) !important;
+    border-radius: 20px !important;
+    padding: 10px 20px !important;
+    box-shadow: inset 0 0 10px rgba(0, 242, 254, 0.1) !important;
+    transition: all 0.3s !important;
+}
+
+input[type="text"]:focus, input[type="search"]:focus {
+    border-color: #ff007f !important;
+    box-shadow: 0 0 15px rgba(255, 0, 127, 0.5), inset 0 0 15px rgba(255, 0, 127, 0.2) !important;
+    outline: none !important;
+}
+
+/* Xóa viền thừa của TikTok */
+[class*="DivVideoContainer"] {
+    background: transparent !important;
 }
